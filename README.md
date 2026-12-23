@@ -1,23 +1,24 @@
-🐱 NADU X BOT
 
-<p align="center">
-  <img src="https://files.catbox.moe/zr2ktu.jpg" width="100%">
-</p><h1 align="center">🐱 NADU X BOT</h1><p align="center">
-  <b>Advanced Facebook / Messenger Bot with Dashboard, Automation & AI</b>
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Version-3.x-blue?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Node.js-20.x-green?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge">
-  <img src="https://img.shields.io/badge/License-MIT-purple?style=for-the-badge">
-</p><p align="center">
-  <a href="https://github.com/maisaakter12341234-hub/Name-nai">
-    <img src="https://img.shields.io/github/stars/maisaakter12341234-hub/Name-nai?style=social">
-  </a>
-  <a href="https://github.com/maisaakter12341234-hub/Name-nai/fork">
-    <img src="https://img.shields.io/github/forks/maisaakter12341234-hub/Name-nai?style=social">
-  </a>
-</p>---
+<div align="center">
 
+<img src="https://files.catbox.moe/qfzwwj.png" alt="Sizuka Minamoto - Shizu Bot Banner" width="100%" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=800&color=00FFD1&background=00000000&center=true&vCenter=true&width=700&lines=NADU+BOT;Facebook+Messenger+Bot;Bot+By+Nadim;Fast+%E2%80%A2+Smart+%E2%80%A2+Powerful+%E2%80%A2+Customizable">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=800&color=0E7C86&background=00000000&center=true&vCenter=true&width=700&lines=NADU+BOT;Facebook+Messenger+Bot;Bot+By+Nadim;Fast+%E2%80%A2+Smart+%E2%80%A2+Powerful+%E2%80%A2+Customizable">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=800&color=0E7C86&background=00000000&center=true&vCenter=true&width=700&lines=NADU+BOT;Facebook+Messenger+Bot;Bot+By+Nadim;Fast+%E2%80%A2+Smart+%E2%80%A2+Powerful+%E2%80%A2+Customizable">
+</picture>
+<br/>
+
+![Bot](https://img.shields.io/badge/NADU--BOT-00FFD1?style=for-the-badge&logo=github&logoColor=white)
+![Node](https://img.shields.io/badge/Node.js-20.x-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Messenger-0084FF?style=for-the-badge&logo=messenger&logoColor=white)
+![Language](https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Owner](https://img.shields.io/badge/Owner-Nadimx404-6E40C9?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
 🚀 Overview
 
 NADU X BOT is a powerful Facebook Messenger bot system designed with automation, AI commands, live dashboard and advanced control features.
