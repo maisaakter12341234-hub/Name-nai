@@ -18,16 +18,16 @@ module.exports = {
     if (text !== "fork" && text !== "repo") return;
 
     try {
-      const imgURL = "https://files.catbox.moe/t7vcp3.jpg";
+      const imgURL = "https://files.catbox.moe/rllflo.png";
       const attachment = await global.utils.getStreamFromURL(imgURL);
 
       return message.reply({
-        body: `🚀 𝗞𝘂𝗥𝘂𝗠𝗶 𝗩3 𝗥𝗲𝗽𝗼
+        body: `🚀 𝗡𝗔𝗗𝗨 𝗫 𝗕𝗢𝗧 𝗩𝟵𝟵 𝗥𝗘𝗣𝗢
 
 🔗 Fork Here:
-https://github.com/EpicDanger198/KuRuMiV3.git
+https://github.com/maisaakter12341234-hub/Name-nai.git
 
-— ɴiនꫝɴ✘Ꭼᴅɪᴛᴢ ⸙`,
+— Cexy Nadu→⸙`,
         attachment
       });
 
