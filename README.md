@@ -1,213 +1,177 @@
-<p align="center">
-  <img src="https://files.catbox.moe/zr2ktu.jpg" alt="KuRuMi-V3 Banner" width="100%">
-</p>
-
-<h1 align="center">🐱 KuRuMi-V3</h1>
+🐱 NADU X BOT
 
 <p align="center">
+  <img src="https://files.catbox.moe/zr2ktu.jpg" width="100%">
+</p><h1 align="center">🐱 NADU X BOT</h1><p align="center">
   <b>Advanced Facebook / Messenger Bot with Dashboard, Automation & AI</b>
-</p>
-
-<p align="center">
+</p><p align="center">
   <img src="https://img.shields.io/badge/Version-3.x-blue?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Node.js-20x-green?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Node.js-20.x-green?style=for-the-badge">
   <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge">
   <img src="https://img.shields.io/badge/License-MIT-purple?style=for-the-badge">
-</p>
+</p><p align="center">
+  <a href="https://github.com/maisaakter12341234-hub/Name-nai">
+    <img src="https://img.shields.io/github/stars/maisaakter12341234-hub/Name-nai?style=social">
+  </a>
+  <a href="https://github.com/maisaakter12341234-hub/Name-nai/fork">
+    <img src="https://img.shields.io/github/forks/maisaakter12341234-hub/Name-nai?style=social">
+  </a>
+</p>---
 
-<p align="center">
-  <img src="https://img.shields.io/github/stars/EpicDanger198/KuRuMi-V3?style=social">
-  <img src="https://img.shields.io/github/forks/EpicDanger198/KuRuMi-V3?style=social">
-  <img src="https://img.shields.io/github/watchers/EpicDanger198/KuRuMi-V3?style=social">
-</p>
+🚀 Overview
 
----
+NADU X BOT is a powerful Facebook Messenger bot system designed with automation, AI commands, live dashboard and advanced control features.
 
-## 🚀 Overview
+«👨‍💻 Owner & Developer: Nadim (Nadu)
 
-**KuRuMi-V3** একটি powerful Messenger bot system যা automation, AI commands, live dashboard এবং advanced control system প্রদান করে।
+⚡ Version: 3.x
 
-> 👨‍💻 Author: **NiSaN**  
-> ⚡ Version: **3.x**  
-> 📜 License: **MIT**
+🌍 Country: Bangladesh
 
----
+🎯 Goal: Best AI Bot in BD
 
-## ✨ Core Features
-
-- ⚡ Real-time CPU, RAM, uptime monitoring  
-- 🤖 AI powered command system  
-- 🔄 Auto restart & smart session handling  
-- 📊 Live dashboard with logs  
-- 🔐 Role-based secure command access  
-- 🔁 Instant config reload system  
-- 📧 Gmail OAuth2 email alerts  
+📜 License: MIT»
 
 ---
 
-## 🧩 Access Control (Roles)
+✨ Core Features
 
-| Role | Access Level        |
-|------|---------------------|
-| 4    | Premium Users       |
-| 3    | Developers          |
-| 2    | Admins              |
-| 1    | Group Administration|
-| 0    | Public Users        |
-
-> 🔐 Higher role = more power
+- ⚡ Real-time CPU, RAM and uptime monitoring
+- 🤖 AI-powered command system
+- 🔄 Auto restart and session handling
+- 📊 Live dashboard with logs
+- 🔐 Role-based command access
+- 🔁 Instant config reload system
+- 📧 Gmail OAuth2 email alerts
 
 ---
 
-## ⚙️ Restricted Commands
+🧩 Access Control (Roles)
 
-| Command  | Role | Function         |
-|----------|------|------------------|
-| blanche  | R    | AI Execution     |
-| themeAI  | R    | Theme AI System  |
+Role| Access Level
+4| Premium Users
+3| Developers
+2| Admins
+1| Group Administrators
+0| Public Users
 
----
-
-## Prefix setup in cmd
-
-```js
-usePrefix: true,   // must use prefix when calling cmd
-usePrefix: false,  // no prefix needed
-usePrefix: "awto", // default cmd — works both with and without prefix
-```
+«🔐 Higher role = More permissions»
 
 ---
 
-## 📦 FCA Setup (kurumi-fca)
+⚙️ Prefix Setup
 
-KuRuMi-V3 uses **kurumi-fca** as the Facebook Chat API.
+usePrefix: true,
+usePrefix: false,
+usePrefix: "auto",
 
-### Install
+---
 
-```bash
+📦 FCA Setup (kurumi-fca)
+
+KuRuMi FCA is used as the Facebook Chat API.
+
+Install
+
 npm install kurumi-fca
-```
 
-### Usage in your project
+FCA Configuration
 
-```js
-const login = require("kurumi-fca");
-
-login({ appState: JSON.parse(require("fs").readFileSync("account.txt", "utf8")) }, (err, api) => {
-    if (err) return console.error(err);
-    console.log("✅ Logged in!");
-
-    api.listenMqtt((err, event) => {
-        if (err) return console.error(err);
-        api.sendMessage("Hello!", event.threadID);
-    });
-});
-```
-
-### fca.js config (select FCA package)
-
-```js
 const fcaList = {
-    kurumifca: "kurumi-fca",   // ← default, use this
+    kurumifca: "kurumi-fca"
 };
+
 const defaultFca = "kurumifca";
+
 module.exports = { fcaList, defaultFca };
-```
 
-> 🔗 NPM: [npmjs.com/package/kurumi-fca](https://www.npmjs.com/package/kurumi-fca)  
-> 🔗 GitHub: [github.com/N1SA9EDITZ/KURUMI-FCA](https://github.com/N1SA9EDITZ/KURUMI-FCA)
+NPM: https://www.npmjs.com/package/kurumi-fca
+
+GitHub: https://github.com/N1SA9EDITZ/KURUMI-FCA
 
 ---
 
-## ⚡ Quick Setup
+⚡ Quick Setup
 
-### 📦 Install Dependencies
+Install Dependencies
 
-```bash
 npm install
-```
 
-### ▶️ Start Bot
+Start Bot
 
-```bash
 node index.js
-```
-
-### 🔐 Dashboard Access
-
-> Username: `admin`  
-> Password: `admin123`
 
 ---
 
-## 🚀 Deployment Guide
+🚀 Deployment Guide
 
-### 🔷 Railway
+Railway
 
-1. Upload repo to GitHub
-2. Login to [Railway](https://railway.app)
-3. Create New Project → Deploy from GitHub
-4. Select repository
-5. Start Command:
+1. Upload repository to GitHub.
+2. Login to Railway.
+3. Create a new project.
+4. Connect your GitHub repository.
+5. Set Start Command:
 
-```bash
 node index.js
-```
 
----
+Render
 
-### 🔶 Render
-
-1. Login to [Render](https://render.com)
-2. Create New Web Service
-3. Connect GitHub repository
+1. Login to Render.
+2. Create New Web Service.
+3. Connect your GitHub repository.
 4. Build Command:
 
-```bash
 npm install
-```
 
 5. Start Command:
 
-```bash
 node index.js
-```
 
 ---
 
-## 🧠 System Requirements
+🧠 System Requirements
 
-- ✅ Node.js 20x
-- ✅ Stable internet connection
-- ⚠️ Proper `config.json` setup required
-- ❌ Invalid `account.txt` will prevent startup
-
----
-
-## 📊 Project Highlights
-
-- ⚙️ Fully customizable
-- 🔐 Secure role system
-- 📡 Real-time monitoring
-- 🤖 AI integration ready
-- 🌐 Dashboard controlled
+- Node.js 20.x
+- Stable internet connection
+- Proper config.json setup (if required)
+- Valid account.txt session (if required)
 
 ---
 
-## ⭐ Support & Contribution
+📊 Project Highlights
+
+- ⚙️ Customizable system
+- 🔐 Role-based access
+- 📡 Monitoring support
+- 🤖 AI integration
+- 🌐 Dashboard support
+- 🚀 Messenger automation
+
+---
+
+⭐ Support & Contribution
 
 If you like this project:
 
 - ⭐ Star the repository
-- 🍴 Fork & customize
+- 🍴 Fork the repository
 - 🛠️ Contribute improvements
+
+GitHub Repository
+
+https://github.com/maisaakter12341234-hub/Name-nai
 
 ---
 
-## 📜 License
+📜 License
 
 This project is licensed under the MIT License.
 
 ---
 
-> *Made with ❤️ by NiSaN*
+<p align="center">
+  <b>Made with ❤️ by NADIM</b>
+</p><p align="center">
+  <b>Powered by NADU 🐬</b>
+</p>
