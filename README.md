@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://files.catbox.moe/qfzwwj.png" alt="Sizuka Minamoto - Shizu Bot Banner" width="100%" />
+<img src="https://files.catbox.moe/qb2sz6.png" alt="Crazy nadu - Nadu X Bot Banner" width="100%" />
 
 <br/><br/>
 
